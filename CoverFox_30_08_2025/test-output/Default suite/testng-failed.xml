@@ -5,8 +5,8 @@
     <classes>
       <class name="coverFox_Test.CoverFox_TC_001_ValidateBanners">
         <methods>
-          <include name="close"/>
           <include name="preCondition"/>
+          <include name="close"/>
           <include name="initializing"/>
           <include name="validateBanners"/>
         </methods>
